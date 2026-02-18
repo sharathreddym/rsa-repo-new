@@ -1,0 +1,21 @@
+{
+    "ORCHESTRATION_EMB_API": "http://dev-orchestrationembeddings-svc.midascore.svc.cluster.local:5001/orchestration/api",
+    "DATAPIPELINE_API": "http://dev-datapipeline-svc.datapipeline.svc.cluster.local:5001/data-pipeline/api",
+    "CONTEXT_CATALOGUE_API": "http://dev-contextcatalogue-svc.contextcatalogue.svc.cluster.local:5001/context-catalogue/api",
+    "ASK_MIDAS_API": "http://dev-askmidas-ss6-svc.midascore.svc.cluster.local:5001/servicesapi/askmidas",
+    "LLM_OPS_API": "http://dev-llmops-svc.llmops.svc.cluster.local:5001/llmops/api",
+    "SS1_LLM_API": "http://dev-ss1-svc.midascore.svc.cluster.local:5001/ss1",
+    "SERVICES_API": "http://dev-servicesapi-svc.midascore.svc.cluster.local:5001/services/api",
+    "SECURITY_API": "http://dev-securityauthorization-svc.midascore.svc.cluster.local:5001/security/api",
+    "AZURE_SUBSCRIPTION_ID": "azure-subscription-id",
+    "AZURE_RESOURCE_GROUP": "MiDAS-rg-core-d-we-001",
+    "AZURE_DATA_FACTORY_NAME": "MiDAS-df-core-d-we-001",
+    "LANGFUSE_HOST": "https://aif-langfuse.midas-d.ai.bosch.com",
+    "KEY_VAULT_URL": "https://midas-kv-core-d-we-001.vault.azure.net/",
+    "ADF_CLIENT_ID": "25e27906-e91c-485c-bf98-3b0a6e31d909",
+    "ADF_CLIENT_SECRET": "",
+    "USERLIST_TENANT_ID": "0ae51e19-07c8-4e4b-bb6d-648ee58410f4",
+    "PIPELINE_NAME": "RSA Similar Requirements",
+    "AZURE_BLOB_CONTAINER_NAME": "usecasepipeline-testing",
+    "AZURE_BLOB_CONNECTION_STRING": ""
+}

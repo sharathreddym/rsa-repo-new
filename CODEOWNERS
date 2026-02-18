@@ -1,0 +1,47 @@
+# CODEOWNERS
+# This file defines individuals or teams responsible for reviewing and approving changes.
+# Format: one pattern per line followed by one or more owners.
+# Reference: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owners for the entire repository
+# Added individual default owner as requested
+*                                   @LWR2KOR @MiDAS/RSA-Admin-Team
+
+# GitHub-related configurations
+.github/                            @MiDAS/devops-team
+
+# Application folders under ss6-rsa
+ss6-rsa/app/                        @MiDAS/RSA-api-team
+ss6-rsa/app/api/v1/                 @MiDAS/RSA-api-team
+ss6-rsa/app/common/                 @MiDAS/RSA-api-team
+ss6-rsa/app/core/config/            @MiDAS/RSA-api-team
+ss6-rsa/app/services/               @MiDAS/RSA-api-team
+
+# Config and dependency files under ss6-rsa
+ss6-rsa/app/config.env              @MiDAS/RSA-api-team
+ss6-rsa/app/prompts.yaml            @MiDAS/RSA-api-team
+ss6-rsa/app/requirements.txt        @MiDAS/RSA-api-team
+ss6-rsa/app/appmain.py              @MiDAS/RSA-api-team
+ss6-rsa/app/VERSION.json            @MiDAS/RSA-api-team
+
+# Documentation
+ss6-rsa/docs/                       @MiDAS/RSA-api-team
+
+# Unit tests
+ss6-rsa/tests/unit/                 @MiDAS/RSA-api-team
+
+# Base URLs and helper scripts
+base_url_dev.json                   @MiDAS/RSA-api-team
+base_url_prod.json                  @MiDAS/RSA-api-team
+base_url_qa.json                    @MiDAS/RSA-api-team
+base_url_sb.json                    @MiDAS/RSA-api-team
+convert_env_to_yaml.py              @MiDAS/devops-team
+
+# Docker and Git-related files
+ss6-rsa/Dockerfile                  @MiDAS/RSA-api-team
+ss6-rsa/.gitattributes              @MiDAS/RSA-api-team
+ss6-rsa/.gitignore                  @MiDAS/RSA-api-team
+
+# Top-level README
+ss6-rsa/README.md                   @MiDAS/RSA-api-team
+
